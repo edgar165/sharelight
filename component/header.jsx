@@ -1,3 +1,4 @@
+import { Link, Outlet } from "react-router-dom";
 function NavBar(params) {
   return (
     <nav className="w-full">
@@ -11,6 +12,7 @@ function NavBar(params) {
 
             <div className="flex flex-row gap-2 items-center">
               <i className="bi bi-telephone"></i>
+
               <p>0201-4567-9725, +2347011047958</p>
             </div>
           </div>
@@ -31,11 +33,11 @@ function NavBar(params) {
           </div>
 
           <div className="flex flex-row gap-4 text-white items-center">
-            <i className="bi bi-facebook fa-solid fa-heart animate-bounce"></i>
-            <i className="bi bi-twitter fa-solid fa-heart animate-bounce"></i>
-            <i className="bi bi-youtube fa-solid fa-heart animate-bounce"></i>
-            <i className="bi bi-linkedin fa-solid fa-heart animate-bounce"></i>
-            <i className="bi bi-search fa-solid fa-heart animate-bounce"></i>
+            <i className="bi bi-facebook fa-solid fa-heart animate-bounce  hover:text-cyan-600 cursor-pointer"></i>
+            <i className="bi bi-twitter fa-solid fa-heart animate-bounce hover:text-cyan-600 cursor-pointer"></i>
+            <i className="bi bi-youtube fa-solid fa-heart animate-bounce hover:text-cyan-600 cursor-pointer"></i>
+            <i className="bi bi-linkedin fa-solid fa-heart animate-bounce hover:text-cyan-600 cursor-pointer"></i>
+            <i className="bi bi-search fa-solid fa-heart animate-bounce hover:text-cyan-600 cursor-pointer"></i>
           </div>
         </div>
       </div>
@@ -342,37 +344,47 @@ function NavBar(params) {
           </div>
 
           <ul className="flex flex-row gap-4 text-[#c02428] font-medium items-center">
-            <li className="flex items-center gap-1">
-              <span>About </span>
-              <span>LW</span>
-              <i className="bi bi-chevron-compact-down"></i>
+            <li className="cursor-pointer hover:text-black">
+              <Link to="/about" className="items-center gap-1">
+                <span >About</span>
+                <span>LW</span>
+                <i className="bi bi-chevron-compact-down"></i>
+              </Link>
             </li>
 
-            <li className="flex items-center gap-1">
+            <li className="cursor-pointer hover:text-black"> 
+                <Link to="/media" className="items-center gap-1">
               <span>Media</span>
               <i className="bi bi-chevron-compact-down"></i>
+              </Link>
             </li>
 
-            <li className="flex items-center gap-1">
+            <li className="cursor-pointer hover:text-black">
+                <Link to="" className="items-center gap-1"></Link>
               <span>Metering</span>
               <i className="bi bi-chevron-compact-down"></i>
             </li>
 
-            <li>Marketing</li>
+            <li className="cursor-pointer hover:text-black">Marketing
+                <Link to="" ></Link>
+            </li>
 
-            <li className="flex items-center gap-1">
+            <li className="cursor-pointer hover:text-black">
+                <Link to="" className=""></Link>
               <span>Customer</span>
               <span>Services</span>
               <i className="bi bi-chevron-compact-down"></i>
             </li>
 
-            <li className="flex items-center gap-1">
+            <li className="cursor-pointer hover:text-black">
+                <Link to="" className="items-center gap-1"></Link>
               <span>Payments </span>
               <span>Center</span>
               <i className="bi bi-chevron-compact-down"></i>
             </li>
 
-            <li className="flex items-center gap-1">
+            <li className="cursor-pointer hover:text-black" >
+                <Link to="" className="items-center gap-1"></Link>
               <span>Live </span>
               <span>Update</span>
               <i className="bi bi-chevron-compact-down"></i>
@@ -380,8 +392,10 @@ function NavBar(params) {
           </ul>
 
           <div className="flex flex-row gap-3 items-center ml-2">
-            <button className="bg-yellow-400 text-black px-6 py-2 rounded-full font-semibold hover:bg-yellow-500
-             hover: transition-transform duration-500 ease-in-out hover:scale-110 active:scale-105 ">
+            <button
+              className="bg-yellow-400 text-black px-6 py-2 rounded-full font-semibold hover:bg-yellow-500
+             hover: transition-transform duration-500 ease-in-out hover:scale-110 active:scale-105 cursor-grab "
+            >
               Login
             </button>
           </div>
